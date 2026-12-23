@@ -126,9 +126,9 @@ You can always find me here 👉🏻
 ### ✍🏻 Latest blog posts
 
 <!-- BLOGPOSTS:START -->
+- [GitHub Spec Kit o Squad: ¿la especificación o el equipo?](https://codertectura.github.io/posts/github-spec-kit-o-squad-especificacion-o-equipo/)
+- [Azure Cosmos DB con Aspire: del emulador al AppHost](https://codertectura.github.io/posts/azure-cosmos-db-con-aspire-del-emulador-al-apphost/)
 - [Azure Cosmos DB Emulator: el camino más sensato de local a CI](https://codertectura.github.io/posts/azure-cosmos-db-emulator-el-camino-mas-sensato-de-local-a-ci/)
-- [Copilot en la empresa: atribución de telemetría sin capturar contenido](https://codertectura.github.io/posts/copilot-en-la-empresa-atribucion-de-telemetria-sin-capturar-el-contenido/)
-- [Copilot Code Review ya se limpia solo: auto-resolución y análisis más inteligente en tus PR](https://codertectura.github.io/posts/copilot-code-review-ya-se-limpia-solo-auto-resolucion-y-analisis-mas-listo-en-tu/)
 <!-- BLOGPOSTS:END -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;<sub>➡️ <a href="https://www.codertectura.com" target="_blank">Read more blog posts...</a></sub>
